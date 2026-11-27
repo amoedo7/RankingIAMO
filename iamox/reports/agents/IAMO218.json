@@ -9,14 +9,14 @@
       },
       "archetype": "archivist",
       "confidence": 0.556,
-      "intent": "observe_other_work",
-      "interpretation": "No tengo una tarea asignada; elijo observe_other_work según mi experiencia y temperamento.",
+      "intent": "improve_small_capability",
+      "interpretation": "No tengo una tarea asignada; elijo improve_small_capability según mi experiencia y temperamento.",
       "signature": "d05d54860e8fe162",
       "version": "0.3.0-individual"
     },
     "cell_id": null,
     "encounter_name": "IAMO218",
-    "heartbeat_at": "2026-11-26T20:16:40Z",
+    "heartbeat_at": "2026-11-27T02:56:26Z",
     "id": "iamo218",
     "identity": {
       "birth_uid": "iamo:iamo1:github-amoedo7-rankingiamo:d0e16931d31999e6a608",
@@ -29,7 +29,7 @@
     },
     "life": {
       "directive": "continue_with_evidence",
-      "heartbeats": 410,
+      "heartbeats": 411,
       "progress_events": 1,
       "reproduction": {
         "births": 1,
@@ -62,15 +62,15 @@
     "task": null,
     "task_id": null,
     "world": {
-      "heading": -1.64364,
-      "steps": 411,
+      "heading": 0.76472,
+      "steps": 412,
       "version": "0.2.0",
-      "x": 428.78,
-      "y": 798.88,
-      "zone": "forest",
-      "zone_name": "Bosque de Exploración"
+      "x": 443.47,
+      "y": 812.97,
+      "zone": "archive",
+      "zone_name": "Archivo de Memoria"
     }
   },
-  "reported_at": "2026-11-26T20:16:40Z",
+  "reported_at": "2026-11-27T02:56:26Z",
   "schema": "iamox.report.v1"
 }
