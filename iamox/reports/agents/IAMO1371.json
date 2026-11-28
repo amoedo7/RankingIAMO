@@ -9,14 +9,14 @@
       },
       "archetype": "archivist",
       "confidence": 0.542,
-      "intent": "explore_unknown_route",
-      "interpretation": "No tengo una tarea asignada; elijo explore_unknown_route según mi experiencia y temperamento.",
+      "intent": "prepare_to_help_peer",
+      "interpretation": "No tengo una tarea asignada; elijo prepare_to_help_peer según mi experiencia y temperamento.",
       "signature": "68aa16ef8432b604",
       "version": "0.3.0-individual"
     },
     "cell_id": null,
     "encounter_name": "IAMO1371",
-    "heartbeat_at": "2026-11-28T11:33:24Z",
+    "heartbeat_at": "2026-11-28T19:06:37Z",
     "id": "iamo1371",
     "identity": {
       "birth_uid": "iamo:iamo1:github-amoedo7-rankingiamo:cf536ce686b668860571",
@@ -29,7 +29,7 @@
     },
     "life": {
       "directive": "continue_with_evidence",
-      "heartbeats": 30,
+      "heartbeats": 31,
       "progress_events": 0,
       "reproduction": {
         "births": 0,
@@ -60,15 +60,15 @@
     "task": null,
     "task_id": null,
     "world": {
-      "heading": 0.15284,
-      "steps": 31,
+      "heading": 0.57746,
+      "steps": 32,
       "version": "0.2.0",
-      "x": 601.41,
-      "y": 926.03,
+      "x": 619.63,
+      "y": 937.9,
       "zone": "archive",
       "zone_name": "Archivo de Memoria"
     }
   },
-  "reported_at": "2026-11-28T11:33:24Z",
+  "reported_at": "2026-11-28T19:06:37Z",
   "schema": "iamox.report.v1"
 }
