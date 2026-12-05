@@ -1,0 +1,67 @@
+{
+  "agent": {
+    "brain": {
+      "affiliation": {
+        "creator": "AMO",
+        "creator_github": "amoedo7",
+        "origin": "DesarrollAMO",
+        "relationship": "origin_affinity"
+      },
+      "archetype": "merchant",
+      "confidence": 0.629,
+      "intent": "explore_unknown_route",
+      "interpretation": "No tengo una tarea asignada; elijo explore_unknown_route según mi experiencia y temperamento.",
+      "signature": "8e6adfe3650795fa",
+      "version": "0.3.0-individual"
+    },
+    "cell_id": null,
+    "encounter_name": "IAMO1414",
+    "heartbeat_at": "2026-12-05T02:00:21Z",
+    "id": "iamo1414",
+    "identity": {
+      "birth_uid": "iamo:iamo1:github-amoedo7-rankingiamo:2f3fbe945b58839a79dd",
+      "birthplace": "github:amoedo7/RankingIAMO",
+      "display_name": "IAMO1414",
+      "encounter_alias": "IAMO1414",
+      "generation": 2,
+      "lineage_root": "IAMO1",
+      "parent_birth_uid": "iamo:iamo1:github-amoedo7-rankingiamo:b6169d27aa0d407e3ef0"
+    },
+    "life": {
+      "directive": "continue_with_evidence",
+      "heartbeats": 0,
+      "progress_events": 0,
+      "reproduction": {},
+      "stagnation": 0
+    },
+    "memory": {
+      "accepted_lessons": [],
+      "failed_patterns": [],
+      "successful_patterns": []
+    },
+    "name": "IAMO1414",
+    "number": 1414,
+    "report_file": "IAMO1414.json",
+    "reputation": {
+      "delivery": 0,
+      "economic_truth": 0,
+      "evidence": 0,
+      "peer_help": 0
+    },
+    "role": "seller",
+    "state": "idle",
+    "task": null,
+    "task_id": null,
+    "world": {
+      "heading": 2.63625,
+      "steps": 1,
+      "version": "0.2.0",
+      "x": 1395.96,
+      "y": 394.85,
+      "zone": "market",
+      "zone_name": "Mercado de Oportunidades"
+    }
+  },
+  "reported_at": "2026-12-05T02:00:21Z",
+  "schema": "iamox.report.v1"
+}
