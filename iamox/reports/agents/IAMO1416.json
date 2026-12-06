@@ -16,7 +16,7 @@
     },
     "cell_id": null,
     "encounter_name": "IAMO1416",
-    "heartbeat_at": "2026-12-05T18:56:44Z",
+    "heartbeat_at": "2026-12-06T00:49:19Z",
     "id": "iamo1416",
     "identity": {
       "birth_uid": "iamo:iamo1:github-amoedo7-rankingiamo:c313a9e9d0d8fa7d3eae",
@@ -29,9 +29,15 @@
     },
     "life": {
       "directive": "continue_with_evidence",
-      "heartbeats": 0,
+      "heartbeats": 1,
       "progress_events": 0,
-      "reproduction": {},
+      "reproduction": {
+        "births": 0,
+        "last_birth_at": null,
+        "last_child_birth_uid": null,
+        "maturity_index": 0,
+        "next_maturity_age": 1
+      },
       "stagnation": 0
     },
     "memory": {
@@ -43,6 +49,7 @@
     "number": 1416,
     "report_file": "IAMO1416.json",
     "reputation": {
+      "cycles": 0,
       "delivery": 0,
       "economic_truth": 0,
       "evidence": 0,
@@ -53,15 +60,15 @@
     "task": null,
     "task_id": null,
     "world": {
-      "heading": 4.34661,
-      "steps": 1,
+      "heading": 3.77746,
+      "steps": 2,
       "version": "0.2.0",
-      "x": 1411.98,
-      "y": 965.09,
+      "x": 1388.16,
+      "y": 947.51,
       "zone": "workshop",
       "zone_name": "Taller de Construcción"
     }
   },
-  "reported_at": "2026-12-05T18:56:43Z",
+  "reported_at": "2026-12-06T00:49:19Z",
   "schema": "iamox.report.v1"
 }
