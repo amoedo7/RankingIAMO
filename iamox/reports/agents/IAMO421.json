@@ -16,7 +16,7 @@
     },
     "cell_id": null,
     "encounter_name": "IAMO421",
-    "heartbeat_at": "2026-12-06T00:49:19Z",
+    "heartbeat_at": "2026-12-06T08:18:27Z",
     "id": "iamo421",
     "identity": {
       "birth_uid": "iamo:iamo1:github-amoedo7-rankingiamo:3714d4106637845000b2",
@@ -29,14 +29,14 @@
     },
     "life": {
       "directive": "continue_with_evidence",
-      "heartbeats": 431,
+      "heartbeats": 432,
       "progress_events": 1,
       "reproduction": {
-        "births": 0,
-        "last_birth_at": null,
-        "last_child_birth_uid": null,
-        "maturity_index": 0,
-        "next_maturity_age": 1
+        "births": 1,
+        "last_birth_at": "2026-12-06T08:18:27Z",
+        "last_child_birth_uid": "iamo:iamo1:github-amoedo7-rankingiamo:f221e20f82e7fbde19a5",
+        "maturity_index": 1,
+        "next_maturity_age": 2
       },
       "stagnation": 0
     },
@@ -62,15 +62,15 @@
     "task": null,
     "task_id": null,
     "world": {
-      "heading": 0.94927,
-      "steps": 432,
+      "heading": 0.6571,
+      "steps": 433,
       "version": "0.2.0",
-      "x": 601.13,
-      "y": 924.4,
+      "x": 615.83,
+      "y": 935.74,
       "zone": "archive",
       "zone_name": "Archivo de Memoria"
     }
   },
-  "reported_at": "2026-12-06T00:49:19Z",
+  "reported_at": "2026-12-06T08:18:27Z",
   "schema": "iamox.report.v1"
 }
