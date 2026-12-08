@@ -9,14 +9,14 @@
       },
       "archetype": "pathfinder",
       "confidence": 0.607,
-      "intent": "prepare_to_help_peer",
-      "interpretation": "No tengo una tarea asignada; elijo prepare_to_help_peer según mi experiencia y temperamento.",
+      "intent": "observe_other_work",
+      "interpretation": "No tengo una tarea asignada; elijo observe_other_work según mi experiencia y temperamento.",
       "signature": "c224369a91816cf1",
       "version": "0.3.0-individual"
     },
     "cell_id": null,
     "encounter_name": "IAMO1422",
-    "heartbeat_at": "2026-12-07T16:00:22Z",
+    "heartbeat_at": "2026-12-08T04:58:27Z",
     "id": "iamo1422",
     "identity": {
       "birth_uid": "iamo:iamo1:github-amoedo7-rankingiamo:72d77ced8a6abb2b638b",
@@ -29,9 +29,15 @@
     },
     "life": {
       "directive": "continue_with_evidence",
-      "heartbeats": 0,
+      "heartbeats": 1,
       "progress_events": 0,
-      "reproduction": {},
+      "reproduction": {
+        "births": 0,
+        "last_birth_at": null,
+        "last_child_birth_uid": null,
+        "maturity_index": 0,
+        "next_maturity_age": 1
+      },
       "stagnation": 0
     },
     "memory": {
@@ -43,6 +49,7 @@
     "number": 1422,
     "report_file": "IAMO1422.json",
     "reputation": {
+      "cycles": 0,
       "delivery": 0,
       "economic_truth": 0,
       "evidence": 0,
@@ -53,15 +60,15 @@
     "task": null,
     "task_id": null,
     "world": {
-      "heading": 1.48016,
-      "steps": 1,
+      "heading": -2.32136,
+      "steps": 2,
       "version": "0.2.0",
-      "x": 1000.47,
-      "y": 884.64,
-      "zone": "plaza",
-      "zone_name": "Plaza DesarrollAMO"
+      "x": 981.51,
+      "y": 864.31,
+      "zone": "forest",
+      "zone_name": "Bosque de Exploración"
     }
   },
-  "reported_at": "2026-12-07T16:00:21Z",
+  "reported_at": "2026-12-08T04:58:27Z",
   "schema": "iamox.report.v1"
 }
