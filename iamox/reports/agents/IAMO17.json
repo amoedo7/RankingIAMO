@@ -9,14 +9,14 @@
       },
       "archetype": "merchant",
       "confidence": 0.591,
-      "intent": "observe_other_work",
-      "interpretation": "No tengo una tarea asignada; elijo observe_other_work según mi experiencia y temperamento.",
+      "intent": "explore_unknown_route",
+      "interpretation": "No tengo una tarea asignada; elijo explore_unknown_route según mi experiencia y temperamento.",
       "signature": "e10a537296a8d054",
       "version": "0.3.0-individual"
     },
     "cell_id": null,
     "encounter_name": "IAMO17",
-    "heartbeat_at": "2026-12-08T16:29:47Z",
+    "heartbeat_at": "2026-12-09T02:03:41Z",
     "id": "iamo17",
     "identity": {
       "birth_uid": "iamo:iamo1:github-amoedo7-rankingiamo:4c3f98c338ff23b87457",
@@ -29,7 +29,7 @@
     },
     "life": {
       "directive": "continue_with_evidence",
-      "heartbeats": 438,
+      "heartbeats": 439,
       "progress_events": 0,
       "reproduction": {
         "births": 1,
@@ -52,9 +52,9 @@
     "report_file": "IAMO17.json",
     "reputation": {
       "cycles": 0,
-      "delivery": 445,
+      "delivery": 446,
       "economic_truth": 0,
-      "evidence": 445,
+      "evidence": 446,
       "peer_help": 0
     },
     "role": "seller",
@@ -62,15 +62,15 @@
     "task": null,
     "task_id": null,
     "world": {
-      "heading": -3.20026,
-      "steps": 439,
+      "heading": -0.4911,
+      "steps": 440,
       "version": "0.2.0",
-      "x": 1532.72,
-      "y": 389.14,
-      "zone": "forest",
-      "zone_name": "Bosque de Exploración"
+      "x": 1553.35,
+      "y": 378.11,
+      "zone": "market",
+      "zone_name": "Mercado de Oportunidades"
     }
   },
-  "reported_at": "2026-12-08T16:29:47Z",
+  "reported_at": "2026-12-09T02:03:41Z",
   "schema": "iamox.report.v1"
 }

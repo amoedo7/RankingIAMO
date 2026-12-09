@@ -9,14 +9,14 @@
       },
       "archetype": "merchant",
       "confidence": 0.642,
-      "intent": "review_personal_memory",
-      "interpretation": "No tengo una tarea asignada; elijo review_personal_memory según mi experiencia y temperamento.",
+      "intent": "explore_unknown_route",
+      "interpretation": "No tengo una tarea asignada; elijo explore_unknown_route según mi experiencia y temperamento.",
       "signature": "ad9e4fd370488b47",
       "version": "0.3.0-individual"
     },
     "cell_id": null,
     "encounter_name": "IAMO428",
-    "heartbeat_at": "2026-12-08T16:29:47Z",
+    "heartbeat_at": "2026-12-09T02:03:41Z",
     "id": "iamo428",
     "identity": {
       "birth_uid": "iamo:iamo1:github-amoedo7-rankingiamo:73b2c51ddc16fa6f12be",
@@ -29,14 +29,14 @@
     },
     "life": {
       "directive": "continue_with_evidence",
-      "heartbeats": 438,
+      "heartbeats": 439,
       "progress_events": 0,
       "reproduction": {
-        "births": 0,
-        "last_birth_at": null,
-        "last_child_birth_uid": null,
-        "maturity_index": 0,
-        "next_maturity_age": 1
+        "births": 1,
+        "last_birth_at": "2026-12-09T02:03:41Z",
+        "last_child_birth_uid": "iamo:iamo1:github-amoedo7-rankingiamo:01f8c08172485fa6beea",
+        "maturity_index": 1,
+        "next_maturity_age": 2
       },
       "stagnation": 0
     },
@@ -62,15 +62,15 @@
     "task": null,
     "task_id": null,
     "world": {
-      "heading": -3.00312,
-      "steps": 439,
+      "heading": -3.68623,
+      "steps": 440,
       "version": "0.2.0",
-      "x": 1486.94,
-      "y": 322.93,
+      "x": 1462.4,
+      "y": 337.79,
       "zone": "market",
       "zone_name": "Mercado de Oportunidades"
     }
   },
-  "reported_at": "2026-12-08T16:29:47Z",
+  "reported_at": "2026-12-09T02:03:41Z",
   "schema": "iamox.report.v1"
 }
