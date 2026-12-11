@@ -9,14 +9,14 @@
       },
       "archetype": "critic",
       "confidence": 0.455,
-      "intent": "review_personal_memory",
-      "interpretation": "No tengo una tarea asignada; elijo review_personal_memory según mi experiencia y temperamento.",
+      "intent": "look_for_useful_problem",
+      "interpretation": "No tengo una tarea asignada; elijo look_for_useful_problem según mi experiencia y temperamento.",
       "signature": "9fa5df39926b02dc",
       "version": "0.3.0-individual"
     },
     "cell_id": null,
     "encounter_name": "IAMO1191",
-    "heartbeat_at": "2026-12-10T21:01:01Z",
+    "heartbeat_at": "2026-12-11T10:52:34Z",
     "id": "iamo1191",
     "identity": {
       "birth_uid": "iamo:iamo1:github-amoedo7-rankingiamo:47f51728b794944eaff2",
@@ -29,7 +29,7 @@
     },
     "life": {
       "directive": "continue_with_evidence",
-      "heartbeats": 237,
+      "heartbeats": 238,
       "progress_events": 0,
       "reproduction": {
         "births": 0,
@@ -60,15 +60,15 @@
     "task": null,
     "task_id": null,
     "world": {
-      "heading": -10.81689,
-      "steps": 238,
+      "heading": -10.84898,
+      "steps": 239,
       "version": "0.2.0",
-      "x": 1744.46,
-      "y": 1164.3,
+      "x": 1744.7,
+      "y": 1164.34,
       "zone": "observatory",
       "zone_name": "Observatorio"
     }
   },
-  "reported_at": "2026-12-10T21:01:01Z",
+  "reported_at": "2026-12-11T10:52:34Z",
   "schema": "iamox.report.v1"
 }

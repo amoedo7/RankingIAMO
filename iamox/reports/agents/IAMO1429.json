@@ -1,0 +1,67 @@
+{
+  "agent": {
+    "brain": {
+      "affiliation": {
+        "creator": "AMO",
+        "creator_github": "amoedo7",
+        "origin": "DesarrollAMO",
+        "relationship": "origin_affinity"
+      },
+      "archetype": "merchant",
+      "confidence": 0.625,
+      "intent": "observe_other_work",
+      "interpretation": "No tengo una tarea asignada; elijo observe_other_work según mi experiencia y temperamento.",
+      "signature": "a055cdf32e7adf5a",
+      "version": "0.3.0-individual"
+    },
+    "cell_id": null,
+    "encounter_name": "IAMO1429",
+    "heartbeat_at": "2026-12-11T10:52:35Z",
+    "id": "iamo1429",
+    "identity": {
+      "birth_uid": "iamo:iamo1:github-amoedo7-rankingiamo:acb8cc382837d131168e",
+      "birthplace": "github:amoedo7/RankingIAMO",
+      "display_name": "IAMO1429",
+      "encounter_alias": "IAMO1429",
+      "generation": 2,
+      "lineage_root": "IAMO1",
+      "parent_birth_uid": "iamo:iamo1:github-amoedo7-rankingiamo:fe833ef590c3ecf8e3cd"
+    },
+    "life": {
+      "directive": "continue_with_evidence",
+      "heartbeats": 0,
+      "progress_events": 0,
+      "reproduction": {},
+      "stagnation": 0
+    },
+    "memory": {
+      "accepted_lessons": [],
+      "failed_patterns": [],
+      "successful_patterns": []
+    },
+    "name": "IAMO1429",
+    "number": 1429,
+    "report_file": "IAMO1429.json",
+    "reputation": {
+      "delivery": 0,
+      "economic_truth": 0,
+      "evidence": 0,
+      "peer_help": 0
+    },
+    "role": "seller",
+    "state": "idle",
+    "task": null,
+    "task_id": null,
+    "world": {
+      "heading": 2.13108,
+      "steps": 1,
+      "version": "0.2.0",
+      "x": 408.45,
+      "y": 254.75,
+      "zone": "forest",
+      "zone_name": "Bosque de Exploración"
+    }
+  },
+  "reported_at": "2026-12-11T10:52:34Z",
+  "schema": "iamox.report.v1"
+}
