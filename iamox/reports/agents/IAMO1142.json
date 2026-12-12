@@ -9,14 +9,14 @@
       },
       "archetype": "maker",
       "confidence": 0.556,
-      "intent": "observe_other_work",
-      "interpretation": "No tengo una tarea asignada; elijo observe_other_work según mi experiencia y temperamento.",
+      "intent": "explore_unknown_route",
+      "interpretation": "No tengo una tarea asignada; elijo explore_unknown_route según mi experiencia y temperamento.",
       "signature": "01a9f8dac2d73508",
       "version": "0.3.0-individual"
     },
     "cell_id": null,
     "encounter_name": "IAMO1142",
-    "heartbeat_at": "2026-12-11T10:52:34Z",
+    "heartbeat_at": "2026-12-12T03:57:15Z",
     "id": "iamo1142",
     "identity": {
       "birth_uid": "iamo:iamo1:github-amoedo7-rankingiamo:ea2527ecbe9df583f058",
@@ -29,7 +29,7 @@
     },
     "life": {
       "directive": "continue_with_evidence",
-      "heartbeats": 287,
+      "heartbeats": 288,
       "progress_events": 0,
       "reproduction": {
         "births": 0,
@@ -60,15 +60,15 @@
     "task": null,
     "task_id": null,
     "world": {
-      "heading": -2.35799,
-      "steps": 288,
+      "heading": 0.41345,
+      "steps": 289,
       "version": "0.2.0",
-      "x": 612.16,
-      "y": 470.5,
-      "zone": "forest",
-      "zone_name": "Bosque de Exploración"
+      "x": 631.11,
+      "y": 478.81,
+      "zone": "workshop",
+      "zone_name": "Taller de Construcción"
     }
   },
-  "reported_at": "2026-12-11T10:52:34Z",
+  "reported_at": "2026-12-12T03:57:15Z",
   "schema": "iamox.report.v1"
 }
