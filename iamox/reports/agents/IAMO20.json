@@ -9,14 +9,14 @@
       },
       "archetype": "maker",
       "confidence": 0.673,
-      "intent": "review_personal_memory",
-      "interpretation": "No tengo una tarea asignada; elijo review_personal_memory según mi experiencia y temperamento.",
+      "intent": "improve_small_capability",
+      "interpretation": "No tengo una tarea asignada; elijo improve_small_capability según mi experiencia y temperamento.",
       "signature": "c599e93300c41825",
       "version": "0.3.0-individual"
     },
     "cell_id": null,
     "encounter_name": "IAMO20",
-    "heartbeat_at": "2026-12-16T15:06:28Z",
+    "heartbeat_at": "2026-12-16T22:36:42Z",
     "id": "iamo20",
     "identity": {
       "birth_uid": "iamo:iamo1:github-amoedo7-rankingiamo:7ccc053c78b70ba6712c",
@@ -29,7 +29,7 @@
     },
     "life": {
       "directive": "continue_with_evidence",
-      "heartbeats": 451,
+      "heartbeats": 452,
       "progress_events": 0,
       "reproduction": {
         "births": 1,
@@ -52,9 +52,9 @@
     "report_file": "IAMO20.json",
     "reputation": {
       "cycles": 0,
-      "delivery": 458,
+      "delivery": 459,
       "economic_truth": 0,
-      "evidence": 458,
+      "evidence": 459,
       "peer_help": 0
     },
     "role": "builder",
@@ -62,15 +62,15 @@
     "task": null,
     "task_id": null,
     "world": {
-      "heading": 1.11837,
-      "steps": 452,
+      "heading": 1.44499,
+      "steps": 453,
       "version": "0.2.0",
-      "x": 1244.27,
-      "y": 788.62,
+      "x": 1248.26,
+      "y": 820.15,
       "zone": "workshop",
       "zone_name": "Taller de Construcción"
     }
   },
-  "reported_at": "2026-12-16T15:06:28Z",
+  "reported_at": "2026-12-16T22:36:42Z",
   "schema": "iamox.report.v1"
 }
