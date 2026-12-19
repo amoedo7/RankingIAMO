@@ -9,14 +9,14 @@
       },
       "archetype": "pathfinder",
       "confidence": 0.583,
-      "intent": "prepare_to_help_peer",
-      "interpretation": "No tengo una tarea asignada; elijo prepare_to_help_peer según mi experiencia y temperamento.",
+      "intent": "improve_small_capability",
+      "interpretation": "No tengo una tarea asignada; elijo improve_small_capability según mi experiencia y temperamento.",
       "signature": "a1067442cc706dbc",
       "version": "0.3.0-individual"
     },
     "cell_id": null,
     "encounter_name": "IAMO873",
-    "heartbeat_at": "2026-12-18T23:38:04Z",
+    "heartbeat_at": "2026-12-19T02:39:20Z",
     "id": "iamo873",
     "identity": {
       "birth_uid": "iamo:iamo1:github-amoedo7-rankingiamo:930aa45fdded06fb71e8",
@@ -29,7 +29,7 @@
     },
     "life": {
       "directive": "continue_with_evidence",
-      "heartbeats": 461,
+      "heartbeats": 462,
       "progress_events": 0,
       "reproduction": {
         "births": 0,
@@ -62,15 +62,15 @@
     "task": null,
     "task_id": null,
     "world": {
-      "heading": 0.67716,
-      "steps": 462,
+      "heading": -1.68397,
+      "steps": 463,
       "version": "0.2.0",
-      "x": 447.11,
-      "y": 466.77,
-      "zone": "plaza",
-      "zone_name": "Plaza DesarrollAMO"
+      "x": 444.8,
+      "y": 446.48,
+      "zone": "forest",
+      "zone_name": "Bosque de Exploración"
     }
   },
-  "reported_at": "2026-12-18T23:38:04Z",
+  "reported_at": "2026-12-19T02:39:20Z",
   "schema": "iamox.report.v1"
 }
