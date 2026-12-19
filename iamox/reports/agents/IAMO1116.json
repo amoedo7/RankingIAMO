@@ -9,14 +9,14 @@
       },
       "archetype": "merchant",
       "confidence": 0.529,
-      "intent": "prepare_to_help_peer",
-      "interpretation": "No tengo una tarea asignada; elijo prepare_to_help_peer según mi experiencia y temperamento.",
+      "intent": "observe_other_work",
+      "interpretation": "No tengo una tarea asignada; elijo observe_other_work según mi experiencia y temperamento.",
       "signature": "b93d0114f02b7abc",
       "version": "0.3.0-individual"
     },
     "cell_id": null,
     "encounter_name": "IAMO1116",
-    "heartbeat_at": "2026-12-19T02:39:20Z",
+    "heartbeat_at": "2026-12-19T08:36:32Z",
     "id": "iamo1116",
     "identity": {
       "birth_uid": "iamo:iamo1:github-amoedo7-rankingiamo:973503c7c55b5000fef2",
@@ -29,7 +29,7 @@
     },
     "life": {
       "directive": "continue_with_evidence",
-      "heartbeats": 332,
+      "heartbeats": 333,
       "progress_events": 0,
       "reproduction": {
         "births": 0,
@@ -60,15 +60,15 @@
     "task": null,
     "task_id": null,
     "world": {
-      "heading": -0.37555,
-      "steps": 333,
+      "heading": -3.26711,
+      "steps": 334,
       "version": "0.2.0",
-      "x": 1478.73,
-      "y": 385.04,
-      "zone": "market",
-      "zone_name": "Mercado de Oportunidades"
+      "x": 1458.83,
+      "y": 387.55,
+      "zone": "forest",
+      "zone_name": "Bosque de Exploración"
     }
   },
-  "reported_at": "2026-12-19T02:39:20Z",
+  "reported_at": "2026-12-19T08:36:32Z",
   "schema": "iamox.report.v1"
 }
