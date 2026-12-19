@@ -9,14 +9,14 @@
       },
       "archetype": "maker",
       "confidence": 0.548,
-      "intent": "review_personal_memory",
-      "interpretation": "No tengo una tarea asignada; elijo review_personal_memory según mi experiencia y temperamento.",
+      "intent": "look_for_useful_problem",
+      "interpretation": "No tengo una tarea asignada; elijo look_for_useful_problem según mi experiencia y temperamento.",
       "signature": "7b1c6ba3f295a8e9",
       "version": "0.3.0-individual"
     },
     "cell_id": null,
     "encounter_name": "IAMO1397",
-    "heartbeat_at": "2026-12-19T08:36:32Z",
+    "heartbeat_at": "2026-12-19T14:37:14Z",
     "id": "iamo1397",
     "identity": {
       "birth_uid": "iamo:iamo1:github-amoedo7-rankingiamo:8f31e6bf46fe95788e0b",
@@ -29,7 +29,7 @@
     },
     "life": {
       "directive": "continue_with_evidence",
-      "heartbeats": 52,
+      "heartbeats": 53,
       "progress_events": 0,
       "reproduction": {
         "births": 0,
@@ -60,15 +60,15 @@
     "task": null,
     "task_id": null,
     "world": {
-      "heading": 1.31899,
-      "steps": 53,
+      "heading": 1.65866,
+      "steps": 54,
       "version": "0.2.0",
-      "x": 1450.83,
-      "y": 985.64,
+      "x": 1448.61,
+      "y": 1010.81,
       "zone": "workshop",
       "zone_name": "Taller de Construcción"
     }
   },
-  "reported_at": "2026-12-19T08:36:32Z",
+  "reported_at": "2026-12-19T14:37:14Z",
   "schema": "iamox.report.v1"
 }
