@@ -16,7 +16,7 @@
     },
     "cell_id": null,
     "encounter_name": "IAMO459",
-    "heartbeat_at": "2026-12-20T10:35:48Z",
+    "heartbeat_at": "2026-12-20T15:49:53Z",
     "id": "iamo459",
     "identity": {
       "birth_uid": "iamo:iamo1:github-amoedo7-rankingiamo:08ee5cc5b23533cdca63",
@@ -29,14 +29,14 @@
     },
     "life": {
       "directive": "continue_with_evidence",
-      "heartbeats": 469,
+      "heartbeats": 470,
       "progress_events": 1,
       "reproduction": {
-        "births": 0,
-        "last_birth_at": null,
-        "last_child_birth_uid": null,
-        "maturity_index": 0,
-        "next_maturity_age": 1
+        "births": 1,
+        "last_birth_at": "2026-12-20T15:49:53Z",
+        "last_child_birth_uid": "iamo:iamo1:github-amoedo7-rankingiamo:3eaba06b5ff20123a867",
+        "maturity_index": 1,
+        "next_maturity_age": 2
       },
       "stagnation": 0
     },
@@ -62,15 +62,15 @@
     "task": null,
     "task_id": null,
     "world": {
-      "heading": 0.26226,
-      "steps": 470,
+      "heading": 0.54391,
+      "steps": 471,
       "version": "0.2.0",
-      "x": 1675.67,
-      "y": 321.98,
+      "x": 1694.99,
+      "y": 333.66,
       "zone": "market",
       "zone_name": "Mercado de Oportunidades"
     }
   },
-  "reported_at": "2026-12-20T10:35:48Z",
+  "reported_at": "2026-12-20T15:49:53Z",
   "schema": "iamox.report.v1"
 }
