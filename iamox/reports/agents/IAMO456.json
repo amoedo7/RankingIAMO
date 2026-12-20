@@ -16,7 +16,7 @@
     },
     "cell_id": null,
     "encounter_name": "IAMO456",
-    "heartbeat_at": "2026-12-19T21:45:47Z",
+    "heartbeat_at": "2026-12-20T00:08:21Z",
     "id": "iamo456",
     "identity": {
       "birth_uid": "iamo:iamo1:github-amoedo7-rankingiamo:c3ac6bf11165a63ddd6d",
@@ -29,14 +29,14 @@
     },
     "life": {
       "directive": "continue_with_evidence",
-      "heartbeats": 466,
+      "heartbeats": 467,
       "progress_events": 0,
       "reproduction": {
-        "births": 0,
-        "last_birth_at": null,
-        "last_child_birth_uid": null,
-        "maturity_index": 0,
-        "next_maturity_age": 1
+        "births": 1,
+        "last_birth_at": "2026-12-20T00:08:21Z",
+        "last_child_birth_uid": "iamo:iamo1:github-amoedo7-rankingiamo:eb983123afe4d21731ad",
+        "maturity_index": 1,
+        "next_maturity_age": 2
       },
       "stagnation": 0
     },
@@ -62,15 +62,15 @@
     "task": null,
     "task_id": null,
     "world": {
-      "heading": 10.11828,
-      "steps": 467,
+      "heading": 10.4464,
+      "steps": 468,
       "version": "0.2.0",
-      "x": 1749.09,
-      "y": 855.0,
+      "x": 1742.1,
+      "y": 856.11,
       "zone": "observatory",
       "zone_name": "Observatorio"
     }
   },
-  "reported_at": "2026-12-19T21:45:47Z",
+  "reported_at": "2026-12-20T00:08:21Z",
   "schema": "iamox.report.v1"
 }
