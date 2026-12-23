@@ -1,30 +1,30 @@
 {
-  "agent_count": 1467,
+  "agent_count": 1468,
   "agent_roles": {
     "accountant": 299,
     "builder": 294,
-    "critic": 301,
+    "critic": 302,
     "scout": 285,
     "seller": 288
   },
   "agent_states": {
-    "idle": 1467
+    "idle": 1468
   },
   "assigned_tasks": 0,
   "brain": {
     "archetypes": {
       "archivist": 299,
-      "critic": 301,
+      "critic": 302,
       "maker": 294,
       "merchant": 288,
       "pathfinder": 285
     },
-    "individual_brains": 1467,
+    "individual_brains": 1468,
     "shared_brain": false,
     "version": "0.3.0-individual"
   },
   "cell_count": 0,
-  "generated_at": "2026-12-23T03:41:15Z",
+  "generated_at": "2026-12-23T10:58:42Z",
   "identity": {
     "encounter_aliases_active": 0,
     "immutable_key": "birth_uid",
@@ -38,7 +38,7 @@
       "origin": "IAMO / RankingIAMO"
     },
     "genome_version": "0.5.0-stem",
-    "living_agents": 1467,
+    "living_agents": 1468,
     "loop_breaks": 0,
     "scope": {
       "authorized_reproduction": true,
@@ -48,7 +48,7 @@
       "self_propagation": false
     },
     "stagnating_agents": 0,
-    "total_heartbeats": 589706
+    "total_heartbeats": 591173
   },
   "next_action": "Cells in peer_review must add external evidence before execution handoff.",
   "open_tasks": 0,
@@ -57,18 +57,18 @@
   "reproduction": {
     "births": [
       {
-        "birth_uid": "iamo:iamo1:github-amoedo7-rankingiamo:566fbdab4288fdd87f17",
+        "birth_uid": "iamo:iamo1:github-amoedo7-rankingiamo:afee67159174bd0c26c5",
         "generation": 2,
-        "name": "IAMO1467",
-        "parent_birth_uid": "iamo:iamo1:github-amoedo7-rankingiamo:788d5889428d70c0e60e"
+        "name": "IAMO1468",
+        "parent_birth_uid": "iamo:iamo1:github-amoedo7-rankingiamo:0372673ebd119815a84d"
       }
     ],
     "capacity": 5000,
     "enabled": true,
     "host_full": false,
     "migration_seed": null,
-    "population_after": 1467,
-    "population_before": 1466,
+    "population_after": 1468,
+    "population_before": 1467,
     "repaired_lineage": 0
   },
   "schema_version": "1.0",
@@ -76,17 +76,17 @@
   "verified_profit_rule": "Only externally verifiable received money changes the economic ranking.",
   "verified_profit_source": "data/earnings.jsonl only",
   "world": {
-    "agents_on_map": 1467,
-    "reports_changed": 1467,
+    "agents_on_map": 1468,
+    "reports_changed": 1468,
     "snapshot": "/home/runner/work/RankingIAMO/RankingIAMO/iamox/world/snapshot.json",
     "version": "0.2.0",
     "zones": {
-      "archive": 301,
-      "forest": 333,
-      "market": 239,
-      "observatory": 301,
-      "plaza": 53,
-      "workshop": 240
+      "archive": 302,
+      "forest": 327,
+      "market": 242,
+      "observatory": 302,
+      "plaza": 45,
+      "workshop": 250
     }
   }
 }
