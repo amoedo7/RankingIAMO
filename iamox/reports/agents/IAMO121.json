@@ -9,14 +9,14 @@
       },
       "archetype": "pathfinder",
       "confidence": 0.585,
-      "intent": "look_for_useful_problem",
-      "interpretation": "No tengo una tarea asignada; elijo look_for_useful_problem según mi experiencia y temperamento.",
+      "intent": "explore_unknown_route",
+      "interpretation": "No tengo una tarea asignada; elijo explore_unknown_route según mi experiencia y temperamento.",
       "signature": "be39c5f179ccbcc6",
       "version": "0.3.0-individual"
     },
     "cell_id": null,
     "encounter_name": "IAMO121",
-    "heartbeat_at": "2026-12-23T22:18:09Z",
+    "heartbeat_at": "2026-12-24T02:46:23Z",
     "id": "iamo121",
     "identity": {
       "birth_uid": "iamo:iamo1:github-amoedo7-rankingiamo:8d33d11f1c5298724ffc",
@@ -29,7 +29,7 @@
     },
     "life": {
       "directive": "continue_with_evidence",
-      "heartbeats": 484,
+      "heartbeats": 485,
       "progress_events": 1,
       "reproduction": {
         "births": 1,
@@ -62,15 +62,15 @@
     "task": null,
     "task_id": null,
     "world": {
-      "heading": -2.15444,
-      "steps": 485,
+      "heading": -1.68986,
+      "steps": 486,
       "version": "0.2.0",
-      "x": 554.58,
-      "y": 564.37,
+      "x": 544.29,
+      "y": 529.6,
       "zone": "forest",
       "zone_name": "Bosque de Exploración"
     }
   },
-  "reported_at": "2026-12-23T22:18:09Z",
+  "reported_at": "2026-12-24T02:46:23Z",
   "schema": "iamox.report.v1"
 }
