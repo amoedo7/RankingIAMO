@@ -9,14 +9,14 @@
       },
       "archetype": "pathfinder",
       "confidence": 0.517,
-      "intent": "explore_unknown_route",
-      "interpretation": "No tengo una tarea asignada; elijo explore_unknown_route según mi experiencia y temperamento.",
+      "intent": "prepare_to_help_peer",
+      "interpretation": "No tengo una tarea asignada; elijo prepare_to_help_peer según mi experiencia y temperamento.",
       "signature": "c5f0b0af96d607ab",
       "version": "0.3.0-individual"
     },
     "cell_id": null,
     "encounter_name": "IAMO491",
-    "heartbeat_at": "2026-12-27T19:59:45Z",
+    "heartbeat_at": "2026-12-27T23:40:50Z",
     "id": "iamo491",
     "identity": {
       "birth_uid": "iamo:iamo1:github-amoedo7-rankingiamo:a391ebd11a0c324e7e03",
@@ -29,14 +29,14 @@
     },
     "life": {
       "directive": "continue_with_evidence",
-      "heartbeats": 501,
+      "heartbeats": 502,
       "progress_events": 0,
       "reproduction": {
-        "births": 0,
-        "last_birth_at": null,
-        "last_child_birth_uid": null,
-        "maturity_index": 0,
-        "next_maturity_age": 1
+        "births": 1,
+        "last_birth_at": "2026-12-27T23:40:50Z",
+        "last_child_birth_uid": "iamo:iamo1:github-amoedo7-rankingiamo:b3b0b9c3e8a5396f0f62",
+        "maturity_index": 1,
+        "next_maturity_age": 2
       },
       "stagnation": 0
     },
@@ -52,9 +52,9 @@
     "report_file": "IAMO491.json",
     "reputation": {
       "cycles": 0,
-      "delivery": 508,
+      "delivery": 509,
       "economic_truth": 0,
-      "evidence": 508,
+      "evidence": 509,
       "peer_help": 0
     },
     "role": "scout",
@@ -62,15 +62,15 @@
     "task": null,
     "task_id": null,
     "world": {
-      "heading": -2.19623,
-      "steps": 502,
+      "heading": 0.71974,
+      "steps": 503,
       "version": "0.2.0",
-      "x": 485.51,
-      "y": 553.2,
-      "zone": "forest",
-      "zone_name": "Bosque de Exploración"
+      "x": 498.37,
+      "y": 564.48,
+      "zone": "plaza",
+      "zone_name": "Plaza DesarrollAMO"
     }
   },
-  "reported_at": "2026-12-27T19:59:45Z",
+  "reported_at": "2026-12-27T23:40:50Z",
   "schema": "iamox.report.v1"
 }
