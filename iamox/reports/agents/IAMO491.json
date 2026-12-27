@@ -9,14 +9,14 @@
       },
       "archetype": "pathfinder",
       "confidence": 0.517,
-      "intent": "review_personal_memory",
-      "interpretation": "No tengo una tarea asignada; elijo review_personal_memory según mi experiencia y temperamento.",
+      "intent": "look_for_useful_problem",
+      "interpretation": "No tengo una tarea asignada; elijo look_for_useful_problem según mi experiencia y temperamento.",
       "signature": "c5f0b0af96d607ab",
       "version": "0.3.0-individual"
     },
     "cell_id": null,
     "encounter_name": "IAMO491",
-    "heartbeat_at": "2026-12-27T08:33:20Z",
+    "heartbeat_at": "2026-12-27T15:37:25Z",
     "id": "iamo491",
     "identity": {
       "birth_uid": "iamo:iamo1:github-amoedo7-rankingiamo:a391ebd11a0c324e7e03",
@@ -29,7 +29,7 @@
     },
     "life": {
       "directive": "continue_with_evidence",
-      "heartbeats": 499,
+      "heartbeats": 500,
       "progress_events": 0,
       "reproduction": {
         "births": 0,
@@ -52,9 +52,9 @@
     "report_file": "IAMO491.json",
     "reputation": {
       "cycles": 0,
-      "delivery": 506,
+      "delivery": 507,
       "economic_truth": 0,
-      "evidence": 506,
+      "evidence": 507,
       "peer_help": 0
     },
     "role": "scout",
@@ -62,15 +62,15 @@
     "task": null,
     "task_id": null,
     "world": {
-      "heading": 0.78891,
-      "steps": 500,
+      "heading": -1.71908,
+      "steps": 501,
       "version": "0.2.0",
-      "x": 534.91,
-      "y": 732.17,
-      "zone": "archive",
-      "zone_name": "Archivo de Memoria"
+      "x": 532.38,
+      "y": 715.25,
+      "zone": "forest",
+      "zone_name": "Bosque de Exploración"
     }
   },
-  "reported_at": "2026-12-27T08:33:20Z",
+  "reported_at": "2026-12-27T15:37:25Z",
   "schema": "iamox.report.v1"
 }
