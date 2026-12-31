@@ -9,14 +9,14 @@
       },
       "archetype": "merchant",
       "confidence": 0.51,
-      "intent": "improve_small_capability",
-      "interpretation": "No tengo una tarea asignada; elijo improve_small_capability según mi experiencia y temperamento.",
+      "intent": "explore_unknown_route",
+      "interpretation": "No tengo una tarea asignada; elijo explore_unknown_route según mi experiencia y temperamento.",
       "signature": "0346d32a907ad2ae",
       "version": "0.3.0-individual"
     },
     "cell_id": null,
     "encounter_name": "IAMO504",
-    "heartbeat_at": "2026-12-31T10:20:27Z",
+    "heartbeat_at": "2026-12-31T18:00:04Z",
     "id": "iamo504",
     "identity": {
       "birth_uid": "iamo:iamo1:github-amoedo7-rankingiamo:7a7c5d89f459e8c35ad0",
@@ -29,14 +29,14 @@
     },
     "life": {
       "directive": "continue_with_evidence",
-      "heartbeats": 514,
+      "heartbeats": 515,
       "progress_events": 0,
       "reproduction": {
-        "births": 0,
-        "last_birth_at": null,
-        "last_child_birth_uid": null,
-        "maturity_index": 0,
-        "next_maturity_age": 1
+        "births": 1,
+        "last_birth_at": "2026-12-31T18:00:04Z",
+        "last_child_birth_uid": "iamo:iamo1:github-amoedo7-rankingiamo:3adeb117ca123c2d36c0",
+        "maturity_index": 1,
+        "next_maturity_age": 2
       },
       "stagnation": 0
     },
@@ -52,9 +52,9 @@
     "report_file": "IAMO504.json",
     "reputation": {
       "cycles": 0,
-      "delivery": 521,
+      "delivery": 522,
       "economic_truth": 0,
-      "evidence": 521,
+      "evidence": 522,
       "peer_help": 0
     },
     "role": "seller",
@@ -62,15 +62,15 @@
     "task": null,
     "task_id": null,
     "world": {
-      "heading": -0.41888,
-      "steps": 515,
+      "heading": -0.05174,
+      "steps": 516,
       "version": "0.2.0",
-      "x": 1476.87,
-      "y": 343.19,
+      "x": 1499.41,
+      "y": 342.02,
       "zone": "market",
       "zone_name": "Mercado de Oportunidades"
     }
   },
-  "reported_at": "2026-12-31T10:20:27Z",
+  "reported_at": "2026-12-31T18:00:04Z",
   "schema": "iamox.report.v1"
 }
